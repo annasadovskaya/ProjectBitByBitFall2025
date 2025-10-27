@@ -51,7 +51,7 @@ public class AutomationTestingOnlineTest {
 
     @Test //Alevtina S
     public void testPriceOfBooking() {
-        final int numDays = 3;
+        final int numDays = 5;
         final int expectedTotal = 100 * numDays + 25 + 15;
 
         driver.get("https://automationintesting.online/");
